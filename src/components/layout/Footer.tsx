@@ -88,7 +88,8 @@ const socialLinks = [
 const quickLinks = [
   { label: "About", href: "/about" },
   { label: "Blog", href: "/blog" },
-  { label: "Contact", href: "/contact" },
+  { label: "Success Stories", href: "/success-stories" },
+  { label: "Panel", href: "/panel" },
   { label: "Apply Now", href: "/contact" },
 ] as const;
 

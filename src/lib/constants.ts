@@ -66,6 +66,18 @@ export interface TimelineStage {
   icon: LucideIcon;
 }
 
+export interface PanelMember {
+  name: string;
+  designation: string;
+}
+
+export interface PanelCategory {
+  title: string;
+  description: string;
+  color: "amber" | "teal" | "navy" | "slate";
+  members: PanelMember[];
+}
+
 // ========================================
 // Programs
 // ========================================
@@ -218,6 +230,54 @@ export const testimonials: Testimonial[] = [
     role: "HR Manager",
     company: "Harvard Business Publishing",
     type: "corporate",
+  },
+  {
+    quote:
+      "Before Talerang, I had no idea what a real corporate environment looked like. The case studies, mentorship, and internship completely transformed how I approach problems. I went from being unsure about my career to landing a role at Godrej within weeks of graduating.",
+    name: "Arjun Mehta",
+    role: "Management Trainee",
+    company: "Godrej Industries",
+    type: "student",
+  },
+  {
+    quote:
+      "The Model Career Competition opened my eyes to what business leadership actually means. Solving a real Starbucks case study at 16 gave me confidence I never thought I'd have. I'm now pursuing economics at St. Stephen's with a clear career vision.",
+    name: "Isha Kapoor",
+    role: "Student",
+    company: "St. Stephen's College, Delhi",
+    type: "student",
+  },
+  {
+    quote:
+      "We've hired over 30 Talerang graduates across our offices. The difference is visible from day one — they understand professional communication, teamwork, and accountability in a way most fresh graduates simply don't.",
+    name: "Rajiv Menon",
+    role: "VP, Human Resources",
+    company: "Schindler Group",
+    type: "corporate",
+  },
+  {
+    quote:
+      "Talerang's Young Leaders Academy gave me a dual advantage — I was earning at a top company on weekdays while building leadership skills on weekends. Within 18 months, I was promoted twice. No other program offers that combination.",
+    name: "Priya Nair",
+    role: "Senior Associate",
+    company: "Aditya Birla Group",
+    type: "student",
+  },
+  {
+    quote:
+      "As someone who has taught at multiple institutions across India, I can say that Talerang's curriculum is genuinely world-class. The Harvard case study methodology adapted for Indian students is both rigorous and deeply practical.",
+    name: "Dr. Anand Sharma",
+    role: "Professor of Management",
+    company: "IIM Bangalore",
+    type: "academic",
+  },
+  {
+    quote:
+      "I was a shy, introverted student who dreaded public speaking. After six months with Talerang, I presented a boardroom strategy to the CEO of my internship company. That moment changed everything for me — I knew I was ready for the real world.",
+    name: "Riya Deshmukh",
+    role: "Consultant",
+    company: "Boston Consulting Group",
+    type: "student",
   },
 ];
 
@@ -479,7 +539,8 @@ export const navLinks = [
     })),
   },
   { label: "Blog", href: "/blog" },
-  { label: "Contact", href: "/contact" },
+  { label: "Success Stories", href: "/success-stories" },
+  { label: "Panel", href: "/panel" },
 ];
 
 // ========================================
@@ -520,3 +581,80 @@ export const founder = {
     "Podcast: Bano Job Ready on Amazon Audible",
   ],
 };
+
+// ========================================
+// Panel
+// ========================================
+
+export const panelCategories: PanelCategory[] = [
+  {
+    title: "Senior Panel",
+    description:
+      "Industry veterans and C-suite leaders who guide Talerang's strategic vision and mentor our top students.",
+    color: "navy",
+    members: [
+      { name: "Vikram Oberoi", designation: "CEO, EIH Limited" },
+      { name: "Naina Lal Kidwai", designation: "Former Chairperson, HSBC India" },
+      { name: "Anu Aga", designation: "Former Chairperson, Thermax Limited" },
+      { name: "Harsh Mariwala", designation: "Chairman, Marico Industries" },
+      { name: "Vinita Bali", designation: "Former MD, Britannia Industries" },
+      { name: "Ronnie Screwvala", designation: "Co-Founder, upGrad" },
+      { name: "Kiran Mazumdar-Shaw", designation: "Chairperson, Biocon Limited" },
+      { name: "Sunil Kant Munjal", designation: "Chairman, Hero Enterprise" },
+      { name: "Meher Pudumjee", designation: "Chairperson, Thermax Limited" },
+      { name: "Anand Mahindra", designation: "Chairman, Mahindra Group" },
+    ],
+  },
+  {
+    title: "Young Leaders Panel",
+    description:
+      "Talerang alumni who have gone on to excel in their careers and now give back as mentors and role models.",
+    color: "amber",
+    members: [
+      { name: "Meghna Sharma", designation: "Analyst, Deutsche Bank" },
+      { name: "Arjun Mehta", designation: "Management Trainee, Godrej" },
+      { name: "Riya Deshmukh", designation: "Consultant, BCG" },
+      { name: "Priya Nair", designation: "Senior Associate, Aditya Birla Group" },
+      { name: "Kabir Sethi", designation: "Product Manager, Flipkart" },
+      { name: "Ananya Iyer", designation: "Associate, McKinsey & Company" },
+      { name: "Rohan Kapoor", designation: "Brand Manager, HUL" },
+      { name: "Snehal Joshi", designation: "Data Analyst, Amazon India" },
+      { name: "Varun Agarwal", designation: "Strategy Lead, Swiggy" },
+      { name: "Diya Chatterjee", designation: "Investment Banking Analyst, JP Morgan" },
+    ],
+  },
+  {
+    title: "Guest Lecturers",
+    description:
+      "Professors, thought leaders, and domain experts who bring real-world knowledge to our classrooms.",
+    color: "teal",
+    members: [
+      { name: "Dr. Anand Sharma", designation: "Professor of Management, IIM Bangalore" },
+      { name: "Prof. Tarun Khanna", designation: "Professor, Harvard Business School" },
+      { name: "Dr. Radhika Chadha", designation: "Economist & Author" },
+      { name: "Prof. Anil Gupta", designation: "Professor of Strategy, INSEAD" },
+      { name: "Dr. Santosh Desai", designation: "MD & CEO, Futurebrands" },
+      { name: "Prof. Nirmalya Kumar", designation: "Professor of Marketing, LBS" },
+      { name: "Dr. Meeta Sengupta", designation: "Education Policy Advisor" },
+      { name: "Prof. Dipak Jain", designation: "Former Dean, INSEAD" },
+    ],
+  },
+  {
+    title: "Chapter Presidents",
+    description:
+      "Student leaders who run Talerang chapters across top colleges in India.",
+    color: "slate",
+    members: [
+      { name: "Aditya Pulikal", designation: "St. Xavier's College, Mumbai" },
+      { name: "Nandini Reddy", designation: "Christ University, Bangalore" },
+      { name: "Siddharth Jain", designation: "SRCC, Delhi" },
+      { name: "Kavya Menon", designation: "Loyola College, Chennai" },
+      { name: "Rahul Banerjee", designation: "Presidency University, Kolkata" },
+      { name: "Anushka Tiwari", designation: "Symbiosis, Pune" },
+      { name: "Devang Shah", designation: "NM College, Mumbai" },
+      { name: "Ishita Gupta", designation: "Lady Shri Ram College, Delhi" },
+      { name: "Arnav Saxena", designation: "St. Joseph's College, Bangalore" },
+      { name: "Pooja Krishnan", designation: "Stella Maris College, Chennai" },
+    ],
+  },
+];
