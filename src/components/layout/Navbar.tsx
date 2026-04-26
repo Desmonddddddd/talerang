@@ -282,7 +282,7 @@ export default function Navbar() {
           <div className="flex items-center gap-3">
             {/* Desktop CTA */}
             <Link
-              href="/apply"
+              href="/contact"
               className={cn(
                 "hidden lg:inline-flex items-center justify-center rounded-lg px-5 py-2.5 text-sm font-semibold transition-all duration-200",
                 "bg-amber text-white hover:bg-amber-dark shadow-sm hover:shadow-md active:scale-[0.98]"
@@ -456,7 +456,7 @@ export default function Navbar() {
             {/* Mobile CTA */}
             <div className="border-t border-border px-4 py-4 sm:px-6">
               <Link
-                href="/apply"
+                href="/contact"
                 onClick={() => setIsMobileOpen(false)}
                 className="flex w-full items-center justify-center rounded-lg bg-amber px-6 py-3 text-base font-semibold text-white transition-colors hover:bg-amber-dark active:scale-[0.98]"
               >

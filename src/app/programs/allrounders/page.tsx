@@ -226,7 +226,7 @@ export default function AllroundersPage() {
                 href="/contact"
                 className="group inline-flex h-13 items-center justify-center gap-2 rounded-full border border-border px-8 text-base font-semibold text-navy transition-colors hover:bg-navy/5"
               >
-                Download Brochure
+                Request Brochure
                 <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
               </Link>
             </div>

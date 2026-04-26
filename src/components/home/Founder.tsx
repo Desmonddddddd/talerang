@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { User, CheckCircle2 } from "lucide-react";
+import { CheckCircle2 } from "lucide-react";
 import { founder } from "@/lib/constants";
 import {
   slideInLeft,
@@ -118,14 +118,21 @@ export default function Founder() {
                 ))}
               </svg>
 
-              {/* Icon */}
-              <div className="flex flex-col items-center gap-3">
-                <div className="flex h-24 w-24 items-center justify-center rounded-full bg-white/[0.06]">
-                  <User className="h-12 w-12 text-white/30" />
+              {/* Initials avatar */}
+              <div className="flex flex-col items-center gap-4">
+                <div className="flex h-28 w-28 items-center justify-center rounded-full bg-gradient-amber shadow-lg shadow-amber/20">
+                  <span className="font-heading text-4xl font-bold text-white">
+                    SR
+                  </span>
                 </div>
-                <span className="text-sm font-medium text-white/20">
-                  Photo
-                </span>
+                <div className="text-center">
+                  <p className="text-base font-semibold text-white/80">
+                    {founder.name}
+                  </p>
+                  <p className="mt-1 text-sm text-white/40">
+                    {founder.role}
+                  </p>
+                </div>
               </div>
             </div>
           </motion.div>

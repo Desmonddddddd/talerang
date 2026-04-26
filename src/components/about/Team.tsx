@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { User, Crown } from "lucide-react";
+import { Crown } from "lucide-react";
 import { team } from "@/lib/constants";
 import {
   staggerContainer,
@@ -39,25 +39,28 @@ function TeamCard({
           isFounder && "sm:flex-row sm:items-start sm:text-left sm:gap-6"
         )}
       >
-        {/* Avatar placeholder */}
+        {/* Avatar with initials */}
         <div
           className={cn(
-            "relative mb-4 flex shrink-0 items-center justify-center rounded-full bg-navy-light",
+            "relative mb-4 flex shrink-0 items-center justify-center rounded-full",
             isFounder
-              ? "h-24 w-24 sm:mb-0 sm:h-28 sm:w-28"
-              : "h-20 w-20"
+              ? "h-24 w-24 sm:mb-0 sm:h-28 sm:w-28 bg-gradient-amber"
+              : "h-20 w-20 bg-navy-light"
           )}
         >
-          {isFounder ? (
-            <Crown className="h-10 w-10 text-amber" />
-          ) : (
-            <User className="h-8 w-8 text-white/60" />
-          )}
+          <span
+            className={cn(
+              "font-heading font-bold text-white select-none",
+              isFounder ? "text-2xl sm:text-3xl" : "text-lg"
+            )}
+          >
+            {member.name.split(" ").map(n => n[0]).join("")}
+          </span>
 
-          {/* Online-style indicator for founder */}
+          {/* Founder crown badge */}
           {isFounder && (
-            <div className="absolute -right-1 -bottom-1 flex h-7 w-7 items-center justify-center rounded-full border-2 border-white bg-amber">
-              <span className="text-[10px] font-bold text-white">F</span>
+            <div className="absolute -right-1 -bottom-1 flex h-7 w-7 items-center justify-center rounded-full border-2 border-white bg-navy">
+              <Crown className="h-3.5 w-3.5 text-amber" />
             </div>
           )}
         </div>

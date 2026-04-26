@@ -89,7 +89,7 @@ const quickLinks = [
   { label: "About", href: "/about" },
   { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact" },
-  { label: "Apply Now", href: "/apply" },
+  { label: "Apply Now", href: "/contact" },
 ] as const;
 
 /* ─────────────────────────────────────────────
@@ -227,18 +227,18 @@ export default function Footer() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-6">
           <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
             <p className="text-xs text-slate-light/70">
-              &copy; 2024 Advantage Leadership Solutions Pvt. Ltd. All rights
+              &copy; 2025 Advantage Leadership Solutions Pvt. Ltd. All rights
               reserved.
             </p>
             <div className="flex items-center gap-6">
               <Link
-                href="/privacy"
+                href="/contact"
                 className="text-xs text-slate-light/70 transition-colors duration-200 hover:text-white"
               >
                 Privacy Policy
               </Link>
               <Link
-                href="/terms"
+                href="/contact"
                 className="text-xs text-slate-light/70 transition-colors duration-200 hover:text-white"
               >
                 Terms of Service
